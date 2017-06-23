@@ -22,7 +22,7 @@ If you need to debug the integration app, please check `./integration/README.md`
 [travis-badge]: https://travis-ci.org/NationalLibraryOfNorway/ngx-mime.svg?branch=master
 [travis-badge-url]: https://travis-ci.org/NationalLibraryOfNorway/ngx-mime
 
-### Clone
+## Clone
 
 Perform the _clone-to-launch_ steps with these terminal commands.
 
@@ -32,3 +32,20 @@ cd ngx-mime
 npm install
 npm start
 ```
+
+## Coding Rules
+To ensure consistency throughout the source code, keep these rules in mind as you are working:
+
+* All features or bug fixes **must be tested** by one or more specs (unit-tests).
+* All public API methods **must be documented**.
+* We follow [Google's JavaScript Style Guide][js-style-guide], but wrap all code at
+  **100 characters**.
+
+## Commit Message Guidelines
+
+We have very precise rules over how our git commit messages can be formatted.  This leads to **more
+readable messages** that are easy to follow when looking through the **project history**.  But also,
+we use the git commit messages to **generate the Mime change log**.
+
+### Commit Message Format
+Add a title and body that follows the [Conventional Commits Specification](https://conventionalcommits.org).
