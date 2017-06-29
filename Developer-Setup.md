@@ -22,9 +22,12 @@ If you need to debug the integration app, please check `./integration/README.md`
 [travis-badge]: https://travis-ci.org/NationalLibraryOfNorway/ngx-mime.svg?branch=master
 [travis-badge-url]: https://travis-ci.org/NationalLibraryOfNorway/ngx-mime
 
-## Clone
-
-Perform the _clone-to-launch_ steps with these terminal commands.
+## Getting your environment set up
+1. Make sure you have node installed with a version at least 7.0.0.
+2. Run ```npm install -g yarn``` to install yarn.
+3. Fork the NationalLibraryOfNorway/ngx-mime repo.
+4. Clone your fork. Recommendation: name your git remotes ```upstream``` for ```NationalLibraryOfNorway/ngx-mime``` and ```<your-username>``` for your fork.
+5. From the root of the project, ```run yarn install```.
 
 ```
 git clone https://github.com/NationalLibraryOfNorway/ngx-mime.git ngx-mime
