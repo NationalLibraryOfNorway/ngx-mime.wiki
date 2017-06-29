@@ -24,17 +24,11 @@ If you need to debug the integration app, please check `./integration/README.md`
 
 ## Getting your environment set up
 1. Make sure you have node installed with a version at least 7.0.0.
-2. Run ```npm install -g yarn``` to install yarn.
-3. Fork the NationalLibraryOfNorway/ngx-mime repo.
-4. Clone your fork. Recommendation: name your git remotes ```upstream``` for ```NationalLibraryOfNorway/ngx-mime``` and ```<your-username>``` for your fork.
-5. From the root of the project, ```run yarn install```.
-
-```
-git clone https://github.com/NationalLibraryOfNorway/ngx-mime.git ngx-mime
-cd ngx-mime
-npm install
-npm start
-```
+2. Run ```npm install -g yarn``` to install Yarn.
+3. Run ```npm install -g @angular/cli``` to install Angular Cli
+4. Fork the NationalLibraryOfNorway/ngx-mime repo.
+5. Clone your fork. Recommendation: name your git remotes ```upstream``` for ```NationalLibraryOfNorway/ngx-mime``` and ```<your-username>``` for your fork.
+6. From the root of the project, ```run yarn install```.
 
 ## Coding Rules
 To ensure consistency throughout the source code, keep these rules in mind as you are working:
