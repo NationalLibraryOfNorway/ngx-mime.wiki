@@ -9,10 +9,10 @@ For existing apps, follow these steps to begin using Angular Material.
 npm install --save @nationallibraryofnorway/ngx-mime
 ```
 
-## Step 2: Install Angular Material
+## Step 2: Install Angular Material and Angular CDK
 
 ```bash
-npm install --save @angular/material
+npm install --save @angular/material @angular/cdk
 ```
 
 ## Step 3: Install Angular Flex Layout
