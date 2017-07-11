@@ -117,7 +117,7 @@ System.config({
   // existing configuration options
   map: {
     // ...
-    '@nationallibraryofnorway/ngx-mime': 'npm:@nationallibraryofnorway/ngx-mime/bundles/material.umd.js',
+    '@nationallibraryofnorway/ngx-mime': 'npm:@nationallibraryofnorway/ngx-mime/bundles/ngx-mime.umd.js',
     // ...
   }
 });
