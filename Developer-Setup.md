@@ -29,20 +29,3 @@ If you need to debug the integration app, please check `./integration/README.md`
 4. Fork the NationalLibraryOfNorway/ngx-mime repo.
 5. Clone your fork. Recommendation: name your git remotes ```upstream``` for ```NationalLibraryOfNorway/ngx-mime``` and ```<your-username>``` for your fork.
 6. From the root of the project, ```run yarn install```.
-
-## Coding Rules
-To ensure consistency throughout the source code, keep these rules in mind as you are working:
-
-* All features or bug fixes **must be tested** by one or more specs (unit-tests).
-* All public API methods **must be documented**.
-* We follow [Google's JavaScript Style Guide](https://google.github.io/styleguide/jsguide.html), but wrap all code at
-  **140 characters**.
-
-## Commit Message Guidelines
-
-We have very precise rules over how our git commit messages can be formatted.  This leads to **more
-readable messages** that are easy to follow when looking through the **project history**.  But also,
-we use the git commit messages to **generate the Mime change log**.
-
-### Commit Message Format
-Add a title and body that follows the [Conventional Commits Specification](https://conventionalcommits.org).
