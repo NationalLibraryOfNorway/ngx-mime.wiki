@@ -9,19 +9,25 @@ For existing apps, follow these steps to begin using Angular Material.
 npm install --save @nationallibraryofnorway/ngx-mime
 ```
 
-## Step 2: Install Angular Material and Angular CDK
+## Step 2: Install Angular Material
 
 ```bash
-npm install --save @angular/material @angular/cdk
+npm install --save @angular/material
 ```
 
-## Step 3: Install Angular Flex Layout
+## Step 3: Install Angular CDK
+
+```bash
+npm install --save @angular/cdk
+```
+
+## Step 4: Install Angular Flex Layout
 
 ```bash
 npm install --save @angular/flex-layout
 ```
 
-## Step 4: Animations
+## Step 5: Animations
 
 Mime depend on the Angular animations module in order to be able to do
 more advanced transitions. If you want these animations to work in your app, you have to
@@ -55,7 +61,7 @@ import { NoopAnimationsModule } from '@angular/platform-browser/animations';
 export class LibraryAppModule { }
 ```
 
-## Step 5: Import the component modules
+## Step 6: Import the component modules
 
 Import the NgModule for the component: 
 
@@ -73,7 +79,7 @@ export class LibraryAppModule { }
 Be sure to import the Mime module _after_ Angular's 
 `BrowserModule`, as the import order matters for NgModules.
 
-## Step 6: Gesture Support
+## Step 7: Gesture Support
 
 Mime rely on
 [HammerJS](http://hammerjs.github.io/) for gestures. In order to get the full feature-set of these
@@ -93,7 +99,7 @@ After installing, import it on your app's root module.
 import 'hammerjs';
 ```
 
-## Step 7: Add Material Icons
+## Step 8: Add Material Icons
 
 load the icon font [Material Design Icons](https://material.io/icons/) in your `index.html`.
 
@@ -101,7 +107,7 @@ load the icon font [Material Design Icons](https://material.io/icons/) in your `
 <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
 ```
 
-## Step 8: Add Mime Viewer to the component
+## Step 9: Add Mime Viewer to the component
 
 ```html
 <mime-viewer></mime-viewer>
