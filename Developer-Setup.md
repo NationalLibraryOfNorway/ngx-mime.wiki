@@ -7,6 +7,14 @@ Features:
 - a demo application that consumes the library in JIT mode and runs in watch mode
 - an integration app that consumes the library in JIT and AOT mode and runs e2e tests
 
+## Getting your environment set up
+1. Make sure you have node installed with a version at least 7.0.0.
+2. Run ```npm install -g yarn``` to install Yarn.
+3. Run ```npm install -g @angular/cli``` to install Angular Cli
+4. Fork the NationalLibraryOfNorway/ngx-mime repo.
+5. Clone your fork. Recommendation: name your git remotes ```upstream``` for ```NationalLibraryOfNorway/ngx-mime``` and ```<your-username>``` for your fork.
+6. From the root of the project, ```run yarn install```.
+
 Common tasks are present as npm scripts:
 
 - `npm start` to run a live-reload server with the demo app
@@ -18,14 +26,3 @@ Common tasks are present as npm scripts:
 - `npm install ./relative/path/to/lib` after `npm run build` to test locally in another app
 
 If you need to debug the integration app, please check `./integration/README.md`.
-
-[travis-badge]: https://travis-ci.org/NationalLibraryOfNorway/ngx-mime.svg?branch=master
-[travis-badge-url]: https://travis-ci.org/NationalLibraryOfNorway/ngx-mime
-
-## Getting your environment set up
-1. Make sure you have node installed with a version at least 7.0.0.
-2. Run ```npm install -g yarn``` to install Yarn.
-3. Run ```npm install -g @angular/cli``` to install Angular Cli
-4. Fork the NationalLibraryOfNorway/ngx-mime repo.
-5. Clone your fork. Recommendation: name your git remotes ```upstream``` for ```NationalLibraryOfNorway/ngx-mime``` and ```<your-username>``` for your fork.
-6. From the root of the project, ```run yarn install```.
