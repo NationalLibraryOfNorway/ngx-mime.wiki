@@ -114,7 +114,7 @@ load the icon font [Material Design Icons](https://material.io/icons/) in your `
 ```
 * **manifestUri**: String.
 
-Must be the uri to your manifest file.
+    Must be the uri to your manifest file.
 * **options**: [OpenSeadragon.Options](https://openseadragon.github.io/docs/OpenSeadragon.html#.Options)
 
 ## Appendix: Configuring SystemJS
