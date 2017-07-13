@@ -110,7 +110,10 @@ load the icon font [Material Design Icons](https://material.io/icons/) in your `
 ## Step 9: Add Mime Viewer to the component
 
 ```html
-<mime-viewer [url]="manifestUrl" [options]="options"></mime-viewer>
+<mime-viewer [manifestUri]="manifestUri" [options]="options"></mime-viewer>
+The _manifestUri_ is of type _string_ and must be the uri to your manifest file
+The _options_ are the same as [OpenSeadragon.Options](https://openseadragon.github.io/docs/OpenSeadragon.html#.Options)
+
 ```
 
 ## Appendix: Configuring SystemJS
