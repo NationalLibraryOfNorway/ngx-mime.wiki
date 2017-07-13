@@ -113,6 +113,7 @@ load the icon font [Material Design Icons](https://material.io/icons/) in your `
 <mime-viewer [manifestUri]="manifestUri" [options]="options"></mime-viewer>
 ```
 * **manifestUri**: String.
+
 Must be the uri to your manifest file.
 * **options**: [OpenSeadragon.Options](https://openseadragon.github.io/docs/OpenSeadragon.html#.Options)
 
