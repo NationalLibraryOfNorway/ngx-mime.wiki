@@ -110,7 +110,7 @@ load the icon font [Material Design Icons](https://material.io/icons/) in your `
 ## Step 9: Add Mime Viewer to the component
 
 ```html
-<mime-viewer></mime-viewer>
+<mime-viewer [url]="manifestUrl" [options]="options"></mime-viewer>
 ```
 
 ## Appendix: Configuring SystemJS
