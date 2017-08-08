@@ -110,12 +110,19 @@ load the icon font [Material Design Icons](https://material.io/icons/) in your `
 ## Step 9: Add Mime Viewer to the component
 
 ```html
-<mime-viewer [manifestUri]="manifestUri" [options]="options"></mime-viewer>
+<mime-viewer [manifestUri]="manifestUri"></mime-viewer>
 ```
 * **manifestUri**: String.
 
     Must be the uri to your manifest file.
-* **options**: [OpenSeadragon.Options](https://openseadragon.github.io/docs/OpenSeadragon.html#.Options)
+
+## Step 10: Add openseadragon
+
+```bash
+npm install --save @openseadragon
+```
+
+Add "../node_modules/openseadragon/build/openseadragon/openseadragon.min.js" to the scripts tag in  .angular-cli.json
 
 ## Appendix: Configuring SystemJS
 
