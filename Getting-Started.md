@@ -119,7 +119,7 @@ load the icon font [Material Design Icons](https://material.io/icons/) in your `
 ## Step 10: Add openseadragon
 
 ```bash
-npm install --save @openseadragon
+npm install --save openseadragon
 ```
 
 Add "../node_modules/openseadragon/build/openseadragon/openseadragon.min.js" to the scripts tag in  .angular-cli.json
