@@ -110,11 +110,15 @@ load the icon font [Material Design Icons](https://material.io/icons/) in your `
 ## Step 9: Add Mime Viewer to the component
 
 ```html
-<mime-viewer [manifestUri]="manifestUri"></mime-viewer>
+<mime-viewer [manifestUri]="manifestUri" [q]="q"></mime-viewer>
 ```
 * **manifestUri**: String.
 
     Must be the uri to your manifest file.
+
+* **q**: String.
+
+    Content search query string.
 
 ## Step 10: Add openseadragon
 
