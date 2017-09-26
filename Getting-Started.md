@@ -107,7 +107,15 @@ load the icon font [Material Design Icons](https://material.io/icons/) in your `
 <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
 ```
 
-## Step 9: Add Mime Viewer to the component
+## Step 9: Add openseadragon
+
+```bash
+npm install --save openseadragon
+```
+
+Add "../node_modules/openseadragon/build/openseadragon/openseadragon.min.js" to the scripts tag in  .angular-cli.json
+
+## Step 10: Add Mime Viewer to the component
 
 ```html
 <mime-viewer [manifestUri]="manifestUri" [canvasIndex]="canvasIndex" [q]="q" [config]="config"></mime-viewer>
@@ -130,14 +138,6 @@ load the icon font [Material Design Icons](https://material.io/icons/) in your `
 * **attributionDialogHideTimeout**: number (-1 meaning no timeout)
 * **navigationControlEnabled**: boolean (true)
 * **initViewerMode**: ViewerMode (ViewerMode.PAGE)
-
-## Step 10: Add openseadragon
-
-```bash
-npm install --save openseadragon
-```
-
-Add "../node_modules/openseadragon/build/openseadragon/openseadragon.min.js" to the scripts tag in  .angular-cli.json
 
 ## Appendix: Configuring SystemJS
 
