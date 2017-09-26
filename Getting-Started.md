@@ -110,19 +110,26 @@ load the icon font [Material Design Icons](https://material.io/icons/) in your `
 ## Step 9: Add Mime Viewer to the component
 
 ```html
-<mime-viewer [manifestUri]="manifestUri" [canvasIndex]="canvasIndex" [q]="q"></mime-viewer>
+<mime-viewer [manifestUri]="manifestUri" [canvasIndex]="canvasIndex" [q]="q" [config]="config"></mime-viewer>
 ```
-* **manifestUri**: string.
+**manifestUri**: string.
 
     Must be the uri to your manifest file.
 
-* **canvasIndex**: number.
+**canvasIndex**: number.
 
     The initial canvas within the sequence to display.
 
-* **q**: string.
+**q**: string.
 
     Content search query string.
+
+**config**: MimeViewerConfig.
+
+* **attributionDialogEnabled**: boolean (true)
+* **attributionDialogHideTimeout**: number (-1 meaning no timeout)
+* **navigationControlEnabled**: boolean (true)
+* **initViewerMode**: ViewerMode (ViewerMode.PAGE)
 
 ## Step 10: Add openseadragon
 
