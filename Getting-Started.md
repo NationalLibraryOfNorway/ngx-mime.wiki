@@ -112,11 +112,15 @@ load the icon font [Material Design Icons](https://material.io/icons/) in your `
 ```html
 <mime-viewer [manifestUri]="manifestUri" [q]="q"></mime-viewer>
 ```
-* **manifestUri**: String.
+* **manifestUri**: string.
 
     Must be the uri to your manifest file.
 
-* **q**: String.
+* **canvasIndex**: number.
+
+    The initial canvas within the sequence to display.
+
+* **q**: string.
 
     Content search query string.
 
