@@ -115,6 +115,12 @@ npm install --save openseadragon
 
 Add "../node_modules/openseadragon/build/openseadragon/openseadragon.min.js" to the scripts tag in  .angular-cli.json
 
+## Step 10: Add d3
+
+```bash
+npm install --save d3
+```
+
 ## Step 10: Add Mime Viewer to the component
 
 ```html
