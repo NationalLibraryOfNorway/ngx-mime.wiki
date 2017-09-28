@@ -121,7 +121,7 @@ Add "../node_modules/openseadragon/build/openseadragon/openseadragon.min.js" to 
 npm install --save d3
 ```
 
-## Step 10: Add Mime Viewer to the component
+## Step 11: Add Mime Viewer to the component
 
 ```html
 <mime-viewer [manifestUri]="manifestUri" [canvasIndex]="canvasIndex" [q]="q" [config]="config"></mime-viewer>
