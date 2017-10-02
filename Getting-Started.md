@@ -130,8 +130,8 @@ npm install --save d3
 | ------------- | ------------- |
 | @Input()<br>manifestUri: string  | Must be the uri to your manifest file  |
 | @Input()<br>canvasIndex: number  | The initial canvas within the sequence to display  |
-| @Input()<br>q_ string  | Content search query string  |
-| @Input()<br>config: MimeViewerConfig  | MimeViewerConfig  |
+| @Input()<br>q: string  | Content search query string  |
+| @Input()<br>config: MimeViewerConfig  | config  |
 | @Output()<br>pageModeChanged: MimeViewerMode  | Emits when an page mode event is fired  |
 
 `MimeViewerConfig`
