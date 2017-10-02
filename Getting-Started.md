@@ -124,21 +124,17 @@ npm install --save d3
 ## Step 11: Add Mime Viewer to the component
 
 ```html
-<mime-viewer [manifestUri]="manifestUri" [canvasIndex]="canvasIndex" [q]="q" [config]="config"></mime-viewer>
+<mime-viewer [manifestUri]="manifestUri" [canvasIndex]="canvasIndex" [q]="q" [config]="config" (pageModeChanged)="onPageModeChanged($event)"></mime-viewer>
 ```
-**manifestUri**: string
+| Name  | Description |
+| ------------- | ------------- |
+| @Input()<br>manifestUri: string  | Must be the uri to your manifest file  |
+| @Input()<br>canvasIndex: number  | The initial canvas within the sequence to display  |
+| @Input()<br>q_ string  | Content search query string  |
+| @Input()<br>config: MimeViewerConfig  | MimeViewerConfig  |
+| @Output()<br>pageModeChanged: MimeViewerMode  | Emits when an page mode event is fired  |
 
-    Must be the uri to your manifest file.
-
-**canvasIndex**: number (optional)
-
-    The initial canvas within the sequence to display.
-
-**q**: string (optional)
-
-    Content search query string.
-
-**config**: MimeViewerConfig (optional)
+`MimeViewerConfig`
 
 * **attributionDialogEnabled**: boolean (true)
 * **attributionDialogHideTimeout**: number (-1 meaning no timeout)
