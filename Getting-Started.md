@@ -133,6 +133,7 @@ npm install --save d3
 | @Input()<br>q: string  | Content search query string  |
 | @Input()<br>config: MimeViewerConfig  | config  |
 | @Output()<br>pageModeChanged: MimeViewerMode  | Emits when an page mode event is fired  |
+| @Output()<br>pageChanged: number  | Emits when an page change event is fired  |
 
 `MimeViewerConfig`
 
