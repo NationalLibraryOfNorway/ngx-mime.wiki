@@ -142,6 +142,18 @@ npm install --save d3
 * **navigationControlEnabled**: boolean (true)
 * **initViewerMode**: ViewerMode (ViewerMode.PAGE)
 
+### Internationalization
+
+The labels can be customized by providing your own instance of MimeViewerIntl. Or use one of the predefined:
+
+* MimeViewerIntlNoNb (Norwegian bokmål)
+
+`
+  providers: [
+    { provide: MimeViewerIntl, useClass: MimeViewerIntlNoNb }
+  ],
+`
+
 ## Appendix: Configuring SystemJS
 
 If your project is using SystemJS for module loading, you will need to add `@nationallibraryofnorway/ngx-mime`
