@@ -29,7 +29,7 @@ If you need to debug the integration app, please check `./integration/README.md`
 
 When working with integration tests:
 
-- `npm run mountebank` to start up api mock
+- `npm run mountebank` to start api mock
 - `npm run start` to start integration app
 
 To run all protractor tests on chrome
