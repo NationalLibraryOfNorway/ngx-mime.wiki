@@ -22,7 +22,7 @@ Common tasks are present as npm scripts:
 - `npm run build` to build the library
 - `npm run lint` to lint 
 - `npm run clean` to clean
-- `npm run integration` to run the integration e2e tests
+- `npm run integration:chrome` to run the integration e2e tests
 - `npm install ./relative/path/to/lib` after `npm run build` to test locally in another app
 
 If you need to debug the integration app, please check `./integration/README.md`.
