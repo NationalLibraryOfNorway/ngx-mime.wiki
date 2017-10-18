@@ -146,6 +146,24 @@ npm install --save d3
 * **ajaxHeaders**: any - A set of headers to include when making AJAX requests to a IIIF Image Server
 * **crossOriginPolicy**: string|boolean - Valid values are 'Anonymous', 'use-credentials', and false
 
+### Add headers
+
+
+```js
+  public config = new MimeViewerConfig({
+    loadTilesWithAjax: true,
+    ajaxHeaders: {
+      'Authentication': 'Bearer MY_AUTH_TOKEN'
+    }
+  });
+
+```
+
+
+```html
+<mime-viewer [manifestUri]="manifestUri" [config]="config"></mime-viewer>
+```
+
 ### Internationalization
 
 The labels can be customized by providing your own instance of MimeViewerIntl. Or use one of the predefined:
