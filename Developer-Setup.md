@@ -24,6 +24,7 @@ Common tasks are present as npm scripts:
 - `npm run clean` to clean
 - `npm run integration` to run the integration e2e tests on all browsers
 - `npm run integration:chrome` to run the integration e2e tests on chrome
+- `npm run integration:firefox` to run the integration e2e tests on firefox
 - `npm install ./relative/path/to/lib` after `npm run build` to test locally in another app
 
 If you need to debug the integration app, please check `./integration/README.md`.
@@ -36,6 +37,10 @@ When working with integration tests:
 To run all protractor tests on chrome
 
 - `npm run protractor:chrome` or `npm run protractor:chrome:headless`
+
+To run all protractor tests on firefox
+
+- `npm run protractor:firefox`
 
 To run specific tests:
 
