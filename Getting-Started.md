@@ -135,6 +135,7 @@ npm install --save d3
 | @Output()<br>pageModeChanged: MimeViewerMode  | Emits when an page mode event is fired  |
 | @Output()<br>pageChanged: number  | Emits when an page change event is fired  |
 | @Output()<br>qChanged: string  | Emits when an content search query change event is fired  |
+| @Output()<br>manifestChanged: MimeManifest  | Emits when an Manifest change event is fired  |
 
 `MimeViewerConfig`
 
