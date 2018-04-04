@@ -132,8 +132,8 @@ npm install --save d3
 | @Input()<br>canvasIndex: number  | The initial canvas within the sequence to display  |
 | @Input()<br>q: string  | Content search query string  |
 | @Input()<br>config: MimeViewerConfig  | config  |
-| @Output()<br>pageModeChanged: MimeViewerMode  | Emits when an page mode event is fired  |
-| @Output()<br>pageChanged: number  | Emits when an page change event is fired  |
+| @Output()<br>viewerModeChanged: MimeViewerMode  | Emits when an page mode event is fired  |
+| @Output()<br>canvasChanged: number  | Emits when an canvas change event is fired  |
 | @Output()<br>qChanged: string  | Emits when an content search query change event is fired  |
 | @Output()<br>manifestChanged: MimeManifest  | Emits when an Manifest change event is fired  |
 
