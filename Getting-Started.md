@@ -142,6 +142,8 @@ npm install --save d3
 * **attributionDialogEnabled**: boolean (true)
 * **attributionDialogHideTimeout**: number (-1 meaning no timeout)
 * **navigationControlEnabled**: boolean (true)
+* **preserveZoomOnCanvasGroupChange**: boolean (false)
+* **startOnTopOnCanvasGroupChange**: boolean (false)
 * **initViewerMode**: ViewerMode (ViewerMode.PAGE)
 * **ajaxWithCredentials**: boolean (false) - Whether to set the withCredentials XHR flag for AJAX requests to a IIIF Image Server
 * **loadTilesWithAjax**: boolean (false) - Whether to load tile data using AJAX requests to a IIIF Image Server
