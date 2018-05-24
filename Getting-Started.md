@@ -124,7 +124,7 @@ npm install --save d3
 ## Step 11: Add Mime Viewer to the component
 
 ```html
-<mime-viewer [manifestUri]="manifestUri" [canvasIndex]="canvasIndex" [q]="q" [config]="config" (pageModeChanged)="onPageModeChanged($event)"></mime-viewer>
+<mime-viewer [manifestUri]="manifestUri" [canvasIndex]="canvasIndex" [q]="q" [config]="config" (viewerModeChanged)="onViewerModeChanged($event)"></mime-viewer>
 ```
 | Name  | Description |
 | ------------- | ------------- |
