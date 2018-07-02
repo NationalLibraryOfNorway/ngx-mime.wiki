@@ -9,39 +9,41 @@ Features:
 
 ## Getting your environment set up
 1. Make sure you have node installed with a version at least 7.0.0.
-2. Run ```npm install -g yarn``` to install Yarn.
-3. Run ```npm install -g @angular/cli``` to install Angular Cli
+2. Install Yarn (https://yarnpkg.com)
+3. Install Nrwl Extensions for Angular (Nx) (https://github.com/nrwl/nx)
 4. Fork the NationalLibraryOfNorway/ngx-mime repo.
-5. Clone your fork. Recommendation: name your git remotes ```upstream``` for ```NationalLibraryOfNorway/ngx-mime``` and ```<your-username>``` for your fork.
-6. From the root of the project, ```run yarn install```.
+5. Clone your fork. Recommendation: name your git remotes `upstream` for `NationalLibraryOfNorway/ngx-mime` and `<your-username>` for your fork.
+6. From the root of the project, `yarn install`.
 
-Common tasks are present as npm scripts:
+### Common tasks are present as npm scripts:
 
-- `npm start` to run a live-reload server with the demo app
-- `npm run test` to test in watch mode, or `npm run test:once` to only run once
-- `npm run build` to build the library
-- `npm run lint` to lint 
-- `npm run clean` to clean
-- `npm run integration` to run the integration e2e tests on all browsers
-- `npm run integration:chrome` to run the integration e2e tests on chrome
-- `npm run integration:firefox` to run the integration e2e tests on firefox
-- `npm install --no-save ./relative/path/to/lib` after `npm run build` to test locally in another app
+- `yarn build:prod` to build the library
+- `yarn start:demo` to run a live-reload server with the demo app
+- You can test one project, like this: `ng test ngx-mime`
+- You can test all projects using `yarn affected:*`, like this: `yarn affected:test --all`
+- Ideally, though, you would only retest the things that were affected by your change: `yarn affected:test --base=master --head=HEAD`
+- And you can also do it in parallel: `yarn affected:test --base=master --head=HEAD --parallel`
+- Retest only the failed projects that: `yarn affected:test --base=master --head=HEAD --parallel --only-failed`
+- `yarn affected:lint --all` to lint 
+- `yarn e2e` to run the e2e tests on all browsers
+- `yarn e2e:chrome` to run e2e tests on chrome
+- `yarn e2e:firefox` to run e2e tests on firefox
+- See https://yarnpkg.com/lang/en/docs/cli/link/ to test locally in another app
 
-If you need to debug the integration app, please check `./integration/README.md`.
+### When working with e2e tests:
 
-When working with integration tests:
-
-- `npm run mountebank` to start api mock
-- `npm run start` to start integration app
+- `yarn mountebank` to start api mock
+- `yarn start:integration` to start integration app
 
 To run all protractor tests on chrome
 
-- `npm run protractor:chrome` or `npm run protractor:chrome:headless`
+- `yarn protractor:chrome` or `yarn protractor:chrome:headless`
 
 To run all protractor tests on firefox
 
-- `npm run protractor:firefox`
+- `yarn protractor:firefox`
 
 To run specific tests:
 
-- `protractor --browser=chrome --tags=@desktop --feature=zoom --headless`
+- `protractor apps/integration-e2e/protractor.conf.js --browser=chrome --tags=@desktop --feature=zoom --headless`
+# 
