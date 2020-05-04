@@ -25,7 +25,7 @@ Features:
 - And you can also do it in parallel: `yarn affected:test --base=master --head=HEAD --parallel`
 - Retest only the failed projects that: `yarn affected:test --base=master --head=HEAD --parallel --only-failed`
 - `yarn affected:lint --all` to lint 
-- `yarn e2e` to run the e2e tests on all browsers
+- `yarn e2e` to run e2e tests on chrome
 - `yarn e2e:chrome` to run e2e tests on chrome
 - `yarn e2e:firefox` to run e2e tests on firefox
 - See https://yarnpkg.com/lang/en/docs/cli/link/ to test locally in another app
