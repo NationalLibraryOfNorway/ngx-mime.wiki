@@ -79,24 +79,10 @@ export class LibraryAppModule { }
 Be sure to import the Mime module _after_ Angular's 
 `BrowserModule`, as the import order matters for NgModules.
 
-## Step 7: Gesture Support
-
-Mime rely on
-[HammerJS](http://hammerjs.github.io/) for gestures. In order to get the full feature-set of these
-components, HammerJS must be loaded into the application.
-
-You can add HammerJS to your application via [npm](https://www.npmjs.com/package/hammerjs), a CDN
-(such as the [Google CDN](https://developers.google.com/speed/libraries/#hammerjs)), or served
-directly from your app.
-
-To install via npm, use the following command:
-```bash
-npm install --save hammerjs
-```
-
-After installing, import it on your app's root module.
-```ts
-import 'hammerjs';
+## Step 7: Theming
+Include the library theme in the app theme.scss
+```javascript
+@import '~@nationallibraryofnorway/ngx-mime/ngx-mime.theme';
 ```
 
 ## Step 8: Add Material Icons
@@ -173,6 +159,7 @@ npm install --save d3
 The labels can be customized by providing your own instance of MimeViewerIntl. Or use one of the predefined:
 
 * MimeViewerIntlNoNb (Norwegian bokmål)
+* MimeViewerIntlLt (Lithuanian)
 
 `
   providers: [
