@@ -83,6 +83,7 @@ Be sure to import the Mime module _after_ Angular's
 Include the library theme in the app theme.scss
 ```javascript
 @import '~@nationallibraryofnorway/ngx-mime/ngx-mime.theme';
+@include ngx-mime-theme($app-theme);
 ```
 
 ## Step 8: Add Material Icons
