@@ -1,5 +1,5 @@
 This is a library for Angular, implementing the
-[Angular Package Format v6.0](https://docs.google.com/document/d/1CZC2rcpxffTDfRDs6p1cfbmKNLA6x5O-NtkJglDaBVs/edit#heading=h.k0mh3o8u5hx).
+[Angular Package Format v9.0](https://docs.google.com/document/d/1CZC2rcpxffTDfRDs6p1cfbmKNLA6x5O-NtkJglDaBVs/edit#heading=h.k0mh3o8u5hx).
 
 Features:
 - the Mime IIIF viewer library
@@ -8,7 +8,7 @@ Features:
 - an integration app that consumes the library in JIT and AOT mode and runs e2e tests
 
 ## Getting your environment set up
-1. Make sure you have node installed with a version at least 7.0.0.
+1. Make sure you have node installed with a version at least 10.0.0.
 2. Install Yarn (https://yarnpkg.com)
 3. Install Nrwl Extensions for Angular (Nx) (https://github.com/nrwl/nx)
 4. Fork the NationalLibraryOfNorway/ngx-mime repo.
