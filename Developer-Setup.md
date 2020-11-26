@@ -8,7 +8,7 @@ Features:
 - an integration app that consumes the library in JIT and AOT mode and runs e2e tests
 
 ## Getting your environment set up
-1. Make sure you have node installed with a version at least 10.0.0.
+1. Angular requires a [current, active LTS, or maintenance LTS](https://nodejs.org/en/about/releases/) version of Node.js.
 2. Install Yarn (https://yarnpkg.com)
 3. Install Nrwl Extensions for Angular (Nx) (https://github.com/nrwl/nx)
 4. Fork the NationalLibraryOfNorway/ngx-mime repo.
