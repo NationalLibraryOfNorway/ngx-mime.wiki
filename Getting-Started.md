@@ -1,4 +1,7 @@
-Use it as an [Angular Component](https://github.com/NationalLibraryOfNorway/ngx-mime/wiki/Getting-Started/_edit#angular) or as a [W3C Custom Elements](https://github.com/NationalLibraryOfNorway/ngx-mime/wiki/Getting-Started/_edit#custom-elements-also-called-web-components)
+Use it as an [Angular Component](https://angular.io/api/core/Component) or as a [W3C Custom Elements](https://www.w3.org/TR/custom-elements/)
+
+* [Use it as an Angular Component](https://github.com/NationalLibraryOfNorway/ngx-mime/wiki/Getting-Started/_edit#angular)
+* [Use it as an W3C Custom Elements](https://github.com/NationalLibraryOfNorway/ngx-mime/wiki/Getting-Started/_edit#custom-elements-also-called-web-components)
 
 # Angular
 
@@ -203,16 +206,16 @@ System.config({
       href="https://fonts.googleapis.com/icon?family=Material+Icons"
       rel="stylesheet"
     />
-    <link href="https://cdn.jsdelivr.net/gh/NationalLibraryOfNorway/ngx-mime@10.0.0/dist/apps/elements/styles.css" rel="stylesheet" />
-    <script type="text/javascript" src="https://cdn.jsdelivr.net/gh/NationalLibraryOfNorway/ngx-mime@10.0.0/dist/apps/elements/scripts.js"></script>
-    <script type="text/javascript" src="https://cdn.jsdelivr.net/gh/NationalLibraryOfNorway/ngx-mime@10.0.0/dist/apps/elements/polyfills-es5.js"></script>
+    <link href="https://cdn.jsdelivr.net/gh/NationalLibraryOfNorway/ngx-mime@10/dist/apps/elements/styles.css" rel="stylesheet" />
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/gh/NationalLibraryOfNorway/ngx-mime@10/dist/apps/elements/scripts.js"></script>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/gh/NationalLibraryOfNorway/ngx-mime@10/dist/apps/elements/polyfills-es5.js"></script>
   </head>
   <body class="mat-app-background">
     <app-mime-viewer
       manifest-uri="https://api.nb.no/catalog/v1/iiif/42d565dec2ab22274992c1d0ad94560c/manifest"
       config='{"initViewerMode": 0}'
     ></app-mime-viewer>
-    <script type="text/javascript" src="https://cdn.jsdelivr.net/gh/NationalLibraryOfNorway/ngx-mime@10.0.0/dist/apps/elements/main-es5.js"></script>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/gh/NationalLibraryOfNorway/ngx-mime@10/dist/apps/elements/main-es5.js"></script>
   </body>
 </html>
 
