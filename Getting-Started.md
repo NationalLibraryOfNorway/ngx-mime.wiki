@@ -1,7 +1,7 @@
 Use it as an [Angular Component](https://angular.io/api/core/Component) or as a [W3C Custom Elements](https://www.w3.org/TR/custom-elements/)
 
-* [Use it as an Angular Component](https://github.com/NationalLibraryOfNorway/ngx-mime/wiki/Getting-Started/_edit#angular)
-* [Use it as an W3C Custom Elements](https://github.com/NationalLibraryOfNorway/ngx-mime/wiki/Getting-Started/_edit#custom-elements-also-called-web-components)
+* [Use it as an Angular Component](https://github.com/NationalLibraryOfNorway/ngx-mime/wiki/Getting-Started#angular)
+* [Use it as an W3C Custom Elements](https://github.com/NationalLibraryOfNorway/ngx-mime/wiki/Getting-Started#custom-elements-also-called-web-components)
 
 # Angular
 
