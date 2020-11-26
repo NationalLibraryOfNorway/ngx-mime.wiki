@@ -212,7 +212,7 @@ System.config({
       manifest-uri="https://api.nb.no/catalog/v1/iiif/42d565dec2ab22274992c1d0ad94560c/manifest"
       config='{"initViewerMode": 0}'
     ></app-mime-viewer>
-    <script type="text/javascript" src="elements/main-es5.js"></script>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/gh/NationalLibraryOfNorway/ngx-mime@10.0.0/dist/apps/elements/main-es5.js"></script>
   </body>
 </html>
 
