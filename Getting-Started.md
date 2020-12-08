@@ -192,6 +192,7 @@ System.config({
 ```
 
 # Custom elements (also called Web Components)
+Add class ```ngx-mime-dark-theme``` to body for dark mode
 ```
 <!DOCTYPE html>
 <html lang="en">
@@ -206,16 +207,16 @@ System.config({
       href="https://fonts.googleapis.com/icon?family=Material+Icons"
       rel="stylesheet"
     />
-    <link href="https://cdn.jsdelivr.net/gh/NationalLibraryOfNorway/ngx-mime@10/dist/apps/elements/styles.css" rel="stylesheet" />
-    <script type="text/javascript" src="https://cdn.jsdelivr.net/gh/NationalLibraryOfNorway/ngx-mime@10/dist/apps/elements/scripts.js"></script>
-    <script type="text/javascript" src="https://cdn.jsdelivr.net/gh/NationalLibraryOfNorway/ngx-mime@10/dist/apps/elements/polyfills-es5.js"></script>
+    <link href="https://cdn.jsdelivr.net/gh/NationalLibraryOfNorway/ngx-mime@10.1/dist/apps/elements/styles.css" rel="stylesheet" />
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/gh/NationalLibraryOfNorway/ngx-mime@10.1/dist/apps/elements/scripts.js"></script>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/gh/NationalLibraryOfNorway/ngx-mime@10.1/dist/apps/elements/polyfills-es5.js"></script>
   </head>
   <body class="mat-app-background">
     <app-mime-viewer
       manifest-uri="https://api.nb.no/catalog/v1/iiif/42d565dec2ab22274992c1d0ad94560c/manifest"
       config='{"initViewerMode": 0}'
     ></app-mime-viewer>
-    <script type="text/javascript" src="https://cdn.jsdelivr.net/gh/NationalLibraryOfNorway/ngx-mime@10/dist/apps/elements/main-es5.js"></script>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/gh/NationalLibraryOfNorway/ngx-mime@10.1/dist/apps/elements/main-es5.js"></script>
   </body>
 </html>
 
