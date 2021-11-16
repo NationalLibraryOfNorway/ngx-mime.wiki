@@ -139,6 +139,7 @@ npm install --save d3
 * **preserveZoomOnCanvasGroupChange**: boolean (false)
 * **startOnTopOnCanvasGroupChange**: boolean (false)
 * **initViewerMode**: ViewerMode (ViewerMode.PAGE)
+* **ignorePhysicalScale**: boolean (false)
 * **ajaxWithCredentials**: boolean (false) - Whether to set the withCredentials XHR flag for AJAX requests to a IIIF Image Server
 * **loadTilesWithAjax**: boolean (false) - Whether to load tile data using AJAX requests to a IIIF Image Server
 * **ajaxHeaders**: any - A set of headers to include when making AJAX requests to a IIIF Image Server
