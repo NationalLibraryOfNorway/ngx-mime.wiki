@@ -17,7 +17,7 @@ Features:
 
 ### Common tasks are present as npm scripts:
 
-- `yarn build:prod` to build the library
+- `yarn build` to build the library
 - `yarn start:demo` to run a live-reload server with the demo app
 - You can test one project, like this: `ng test ngx-mime`
 - You can test all projects using `yarn affected:*`, like this: `yarn affected:test --all`
