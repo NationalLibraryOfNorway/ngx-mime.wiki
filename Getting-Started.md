@@ -210,14 +210,14 @@ Add class ```ngx-mime-dark-theme``` to body for dark mode
     />
     <link href="https://cdn.jsdelivr.net/gh/NationalLibraryOfNorway/ngx-mime@v13/dist/apps/elements/styles.css" rel="stylesheet" />
     <script type="text/javascript" src="https://cdn.jsdelivr.net/gh/NationalLibraryOfNorway/ngx-mime@v13/dist/apps/elements/scripts.js"></script>
-    <script type="text/javascript" src="https://cdn.jsdelivr.net/gh/NationalLibraryOfNorway/ngx-mime@v13/dist/apps/elements/polyfills-es5.js"></script>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/gh/NationalLibraryOfNorway/ngx-mime@v13/dist/apps/elements/polyfills.js"></script>
   </head>
   <body class="mat-app-background">
     <app-mime-viewer
       manifest-uri="https://api.nb.no/catalog/v1/iiif/42d565dec2ab22274992c1d0ad94560c/manifest"
       config='{"initViewerMode": 0}'
     ></app-mime-viewer>
-    <script type="text/javascript" src="https://cdn.jsdelivr.net/gh/NationalLibraryOfNorway/ngx-mime@v13/dist/apps/elements/main-es5.js"></script>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/gh/NationalLibraryOfNorway/ngx-mime@v13/dist/apps/elements/main.js"></script>
   </body>
 </html>
 
