@@ -28,11 +28,19 @@ npm install --save @angular/material
 npm install --save @angular/cdk
 ```
 
-## Step 4: Install Angular Flex Layout
+## Step 4: Install Tailwind CSS
 
-```bash
-npm install --save @angular/flex-layout
-```
+[Get started with Tailwind CSS](https://tailwindcss.com/docs/installation)
+
+
+Configure your template paths
+
+`
+  content: [
+    './src/**/*.{html,ts}',
+    './node_modules/@nationallibraryofnorway/ngx-mime/esm2020/**/*.mjs'
+  ],
+`
 
 ## Step 5: Animations
 
