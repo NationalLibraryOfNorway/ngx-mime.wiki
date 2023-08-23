@@ -33,11 +33,10 @@ npm install --save @angular/cdk
 [Get started with Tailwind CSS](https://tailwindcss.com/docs/installation)
 
 
-Configure your template paths
+Add library to your template paths in `tailwind.config.js`
 
 `
   content: [
-    './src/**/*.{html,ts}',
     './node_modules/@nationallibraryofnorway/ngx-mime/esm2020/**/*.mjs'
   ],
 `
