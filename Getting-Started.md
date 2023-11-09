@@ -142,6 +142,7 @@ npm install --save d3
 
 * **attributionDialogEnabled**: boolean (true)
 * **attributionDialogHideTimeout**: number (-1 meaning no timeout)
+* **initRecognizedTextContentMode**: RecognizedTextMode (RecognizedTextMode.NONE)
 * **navigationControlEnabled**: boolean (true)
 * **preserveZoomOnCanvasGroupChange**: boolean (false)
 * **startOnTopOnCanvasGroupChange**: boolean (false)
