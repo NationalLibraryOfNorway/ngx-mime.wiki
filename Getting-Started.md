@@ -172,18 +172,27 @@ npm install --save d3
 <mime-viewer [manifestUri]="manifestUri" [config]="config"></mime-viewer>
 ```
 
+
 ### Internationalization
 
-The labels can be customized by providing your own instance of MimeViewerIntl. Or use one of the predefined:
+English labels are used by default. To select another bundled locale, add
+`provideMimeViewerIntl` to the application configuration:
 
-* MimeViewerIntlNoNb (Norwegian bokmål)
-* MimeViewerIntlLt (Lithuanian)
+```ts
+import { ApplicationConfig } from '@angular/core';
+import {
+  Locales,
+  provideMimeViewerIntl,
+} from '@nationallibraryofnorway/ngx-mime';
 
-`
-  providers: [
-    { provide: MimeViewerIntl, useClass: MimeViewerIntlNoNb }
-  ],
-`
+export const appConfig: ApplicationConfig = {
+  providers: [provideMimeViewerIntl({ locale: Locales.NORWEGIAN })],
+};
+```
+
+The configured locale applies to every viewer in the application, while each
+viewer receives its own `MimeViewerIntl` instance. Runtime label changes in one
+viewer therefore do not affect other viewers.
 
 ## Appendix: Configuring SystemJS
 
